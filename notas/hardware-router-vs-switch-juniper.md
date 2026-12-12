@@ -2,7 +2,7 @@
 
 Actualizado: 12 de diciembre de 2026
 
-Punto de partida: [Hardware Differences between Routers and Switches](https://blog.ipspace.net/2021/11/router-switch-hardware/) (Ivan Pepelnjak, ipSpace, 18 de noviembre de 2021), en la Fase 0 del [training](../README.md).
+Punto de partida: [Hardware Differences between Routers and Switches](https://blog.ipspace.net/2021/11/router-switch-hardware/) (Ivan Pepelnjak, ipSpace, 18 de noviembre de 2021), en la Fase 0 del [plan de lecturas](../plan-de-lecturas-por-tematica-y-nivel.md).
 
 > **Cómo se ha construido este documento.** Los datos proceden de la lectura completa de los artículos listados en "Referencias en las que se basa este documento", descargados el 12 de diciembre de 2026. Dos fuentes solo se han podido consultar a través de extractos del buscador y están marcadas como tales. Los apartados marcados como **(interpretación)** son conclusiones mías a partir de las fuentes, no afirmaciones de los autores. Cada concepto técnico lleva entre paréntesis una descripción breve la primera vez que aparece. Las cifras de producto proceden casi siempre de Juniper (fabricante): son fiables para el detalle técnico, pero no son neutrales. Antes de usar una cifra para dimensionar un diseño, contrástala con el datasheet (hoja de características del fabricante) o la documentación de tu versión de Junos.
 >
