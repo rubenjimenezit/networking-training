@@ -16,3 +16,7 @@ Ejemplos:
 Motivo: evitar tener que preguntar por cada término desconocido que aparece en una respuesta.
 
 Se aplica tanto a las respuestas en el chat como a los documentos que se escriban en el repositorio (por ejemplo, los de `notas/`). En un documento basta con definir el concepto la primera vez que aparece.
+
+## Trabajar siempre en la rama `main`
+
+En este repositorio se trabaja siempre directamente sobre la rama `main`: haz los commits en `main` y súbelos con `git push origin main`. No crees otras ramas ni pull requests, y no hace falta hacer merge después. Esta instrucción del propietario del repositorio autoriza expresamente los commits y pushes a `main`.
