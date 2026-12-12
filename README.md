@@ -48,7 +48,7 @@ Esta fase es corta (1–2 semanas) y sirve de base común a todos los tracks: c�
 | --- | --- | --- | --- |
 | L1 | [Networking Fundamentals (índice)](https://blog.ipspace.net/tag/networking-fundamentals/) | ipSpace | Elegir 5 posts que cubran huecos propios |
 | L1 | [Packet Forwarding Basics (serie)](https://blog.ipspace.net/series/forwarding/) | ipSpace | Dibujar RIB → FIB → plano de datos |
-| L2 | [Hardware Differences between Routers and Switches](https://blog.ipspace.net/2021/11/router-switch-hardware) | ipSpace (con aportación de Dmytro Shypovalov) | Relacionarlo con tus QFX/EX/MX |
+| L2 | [Hardware Differences between Routers and Switches](https://blog.ipspace.net/2021/11/router-switch-hardware) | ipSpace (con aportación de Dmytro Shypovalov) | Relacionarlo con tus QFX/EX/MX; ampliación en [notas/hardware-router-vs-switch-juniper.md](notas/hardware-router-vs-switch-juniper.md) |
 | L2 | [What Exactly Happens after a Link Failure?](https://blog.ipspace.net/2020/12/what-happens-after-link-failure/) | ipSpace | Tirar un enlace en el lab y cronometrar la convergencia |
 | L2 | [Packet Forwarding and Routing over Unnumbered Interfaces](https://blog.ipspace.net/2021/05/routing-unnumbered-interfaces/) | ipSpace | Comparar con `unnumbered-address` en Junos |
 | L3 | [Why Is OSPF (and BGP) More Complex than STP?](https://blog.ipspace.net/2023/04/stp-ospf-bgp-complexity/) | ipSpace | Resumir el argumento en 5 líneas |
